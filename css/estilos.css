@@ -1,0 +1,14 @@
+body {
+	font-family: Arial, sans-serif;
+	margin: 40 px;
+	background-color: #f7dee2;
+}
+
+h1 {
+	color: #8000080;
+}
+
+.hola{
+	font-size: 200px;
+	text-align: center;
+}
